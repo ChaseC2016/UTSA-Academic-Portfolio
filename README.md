@@ -13,3 +13,5 @@ The .pdf's in this repo are summarized lab instructions with my own answers and 
 #### IS 3413 | Networking and Telecommunications
 
 #### IS 4543 | Cyber Attack and Defend 
+
+#### IS-3543 | Cyber Analytics Policy, Law and Ethics
