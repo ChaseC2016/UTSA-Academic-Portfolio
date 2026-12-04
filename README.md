@@ -9,3 +9,5 @@ A collection of academic coursework, programming assignments, case studies, and 
 #### MGT 3013 | Introduction to Organization Theory, Behavior, and Management
 
 #### IS 3413 | Networking and Telecommunications
+
+#### IS 4543 | Cyber Attack and Defend 
